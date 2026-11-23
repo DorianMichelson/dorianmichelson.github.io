@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
   // Formulaire de contact : créer un formulaire gratuit sur https://formspree.io
   // puis coller ici son adresse, ex. "https://formspree.io/f/abcdwxyz".
   // Tant que c'est vide, le bouton ouvre la messagerie du visiteur avec le message prérempli.
-  formEndpoint: "",
+  formEndpoint: "https://formspree.io/f/xaeoljyl",
 
   // Statistiques de visite (Umami, gratuit et sans cookie) : voir le README.
   // Coller ici le "Website ID" donné par Umami, ex. "1a2b3c4d-5e6f-...".
