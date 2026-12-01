@@ -234,7 +234,7 @@ window.I18N.fr = {
     forecast: {
       title: "Prévoir la suite d’une série temporelle",
       text: "Quelle température fera-t-il chaque mois l’an prochain ? On entraîne la méthode sur le passé, puis on mesure son erreur sur une année qu’elle n’a jamais vue. Comparez trois approches.",
-      career: "Modèles d’IA intégrés au superordinateur de Météo France, et LSTM sur séries temporelles dans mon projet de fin d’études.",
+      career: "Modèles d’IA intégrés au superordinateur de Météo France et LSTM sur séries temporelles dans mon projet de fin d’études.",
       mean: "Moyenne",
       trend: "Tendance",
       seasonal: "Saisons + tendance",
@@ -267,8 +267,8 @@ window.I18N.fr = {
 
     sql: {
       title: "Interroger une base de données",
-      text: "Une base de tâches, comme celle de mon logiciel de gestion de projet. Choisissez une question : voici la requête SQL qui y répond, et son résultat.",
-      career: "Bases SQL en alternance, et SQL Server avec Entity Framework Core dans mon logiciel de gestion de tâches.",
+      text: "Une base de tâches, comme celle de mon logiciel de gestion de projet. Choisissez une question : voici la requête SQL qui y répond et son résultat.",
+      career: "Bases SQL en alternance et SQL Server avec Entity Framework Core dans mon logiciel de gestion de tâches.",
       table: "Table taches",
       result: "Résultat",
       rows: "lignes",
@@ -330,15 +330,15 @@ window.I18N.fr = {
 
   making: {
     title: "Comment j’ai fait ce site",
-    lead: "Si vous avez déjà lu du code écrit par une IA, vous avez peut-être reconnu quelques réflexes dans le CSS de ce site. C’est normal, et je préfère vous le dire moi-même.",
+    lead: "Si vous avez déjà lu du code écrit par une IA, vous avez peut-être reconnu quelques réflexes dans le CSS de ce site. C’est normal et je préfère vous le dire moi-même.",
     whoTitle: "Qui a fait quoi",
     who: `
-<p>J’ai construit ce site avec Claude, l’IA d’Anthropic. Le design web n’est pas mon métier : je viens de la data science et du développement logiciel, et mon parcours le montre assez clairement. J’ai donc confié à Claude la partie visuelle du site.</p>
+<p>J’ai construit ce site avec Claude, l’IA d’Anthropic. Le design web n’est pas mon métier : je viens de la data science et du développement logiciel et mon parcours le montre assez clairement. J’ai donc confié à Claude la partie visuelle du site.</p>
 <p>L’idée du site vient de moi, comme son contenu et le choix des sujets. Les démos et les articles portent sur ce que je pratique vraiment : la maintenance prédictive de mon projet de fin d’études, les séries temporelles, SQL, le calcul haute performance que j’ai découvert chez Météo France.</p>
 <p>Je comprends ce code et je sais l’expliquer, du petit réseau de neurones de la page d’accueil jusqu’à la détection d’anomalies.</p>`,
     whyTitle: "Pourquoi je travaille avec une IA",
     why: `
-<p>Sans IA, ce site m’aurait sans doute demandé plusieurs semaines, et une bonne partie de ce temps serait passée à chercher pourquoi une grille débordait ou pourquoi un menu refusait de s’ouvrir sur mobile. Je n’y aurais rien appris d’utile pour mon métier.</p>
+<p>Sans IA, ce site m’aurait sans doute demandé plusieurs semaines et une bonne partie de ce temps serait passée à chercher pourquoi une grille débordait ou pourquoi un menu refusait de s’ouvrir sur mobile. Je n’y aurais rien appris d’utile pour mon métier.</p>
 <p>C’est ce que je retiens de ce projet. Se passer de l’IA aujourd’hui, c’est surtout perdre du temps sur des tâches qu’elle fait bien, au lieu de le consacrer à ce qui demande de réfléchir : comprendre le besoin et vérifier le résultat.</p>
 <p>Je ne lui fais pas confiance les yeux fermés pour autant. Une IA peut se tromper avec beaucoup d’assurance (c’est d’ailleurs un des sujets de la page <a href="ia.html#limites">Comprendre l’IA</a>), alors je relis et je teste avant de publier. C’est mon nom qui est sur ce site, c’est donc à moi d’en répondre.</p>`,
     outro: `Une question sur ma façon de travailler, ou un réflexe CSS que vous avez repéré ? <a href="index.html#contact">Écrivez-moi</a>.`
@@ -357,7 +357,7 @@ window.I18N.fr = {
       lead: "Trois termes souvent employés comme synonymes. Ils désignent en réalité des cercles emboîtés.",
       body: `
 <p>L’<strong>intelligence artificielle</strong> est le domaine le plus large : tout programme qui accomplit une tâche qu’on croyait réservée à l’humain, comme jouer aux échecs, traduire un texte ou reconnaître un visage. Les premiers systèmes suivaient des règles écrites à la main par des experts : « si la température dépasse 39 °C et que la toux persiste, alors… ».</p>
-<p>Le <strong>machine learning</strong> (apprentissage automatique) change d’approche. Au lieu d’écrire les règles, on donne au programme des milliers d’exemples et il trouve lui-même les régularités. Pour filtrer les spams, on ne liste pas tous les mots suspects : on montre des emails déjà triés, et l’algorithme apprend à distinguer les deux.</p>
+<p>Le <strong>machine learning</strong> (apprentissage automatique) change d’approche. Au lieu d’écrire les règles, on donne au programme des milliers d’exemples et il trouve lui-même les régularités. Pour filtrer les spams, on ne liste pas tous les mots suspects : on montre des emails déjà triés et l’algorithme apprend à distinguer les deux.</p>
 <p>Le <strong>deep learning</strong> (apprentissage profond) est une famille de méthodes de machine learning qui s’appuie sur des réseaux de neurones à nombreuses couches. C’est lui qui a permis les grands progrès récents en vision, en reconnaissance vocale et en génération de texte.</p>
 <p>Enfin, l’<strong>IA générative</strong> (ChatGPT, générateurs d’images) est une application du deep learning : des modèles qui produisent un contenu nouveau au lieu de simplement classer ce qu’on leur donne.</p>`,
       diagram: {
@@ -367,7 +367,7 @@ window.I18N.fr = {
         gen: "IA générative",
         caption: "Chaque cercle est un cas particulier de celui qui le contient."
       },
-      after: `<p class="takeaway"><strong>À retenir :</strong> tout le deep learning est du machine learning, et tout le machine learning est de l’IA. L’inverse n’est pas vrai.</p>`
+      after: `<p class="takeaway"><strong>À retenir :</strong> tout le deep learning est du machine learning et tout le machine learning est de l’IA. L’inverse n’est pas vrai.</p>`
     },
 
     apprendre: {
@@ -375,7 +375,7 @@ window.I18N.fr = {
       title: "Comment une machine apprend-elle ?",
       lead: "Pour une machine, apprendre, c’est ajuster des nombres jusqu’à ce que ses erreurs deviennent petites.",
       body: `
-<p>Un modèle est une formule avec des réglages, qu’on appelle des <strong>paramètres</strong>. Le plus simple qui soit est une droite : <code>prédiction = a × x + b</code>. Il a deux paramètres : <code>a</code>, la pente, et <code>b</code>, la hauteur.</p>
+<p>Un modèle est une formule avec des réglages, qu’on appelle des <strong>paramètres</strong>. Le plus simple qui soit est une droite : <code>prédiction = a × x + b</code>. Il a deux paramètres : <code>a</code>, la pente et <code>b</code>, la hauteur.</p>
 <p>L’apprentissage suit toujours la même boucle :</p>
 <ol>
   <li>le modèle fait une prédiction pour chaque exemple ;</li>
@@ -385,7 +385,7 @@ window.I18N.fr = {
 </ol>
 <p>C’est la <strong>descente de gradient</strong>. Imaginez-vous en montagne dans le brouillard, à la recherche de la vallée : vous tâtez la pente sous vos pieds et faites un pas vers le bas, encore et encore.</p>
 <p>La taille du pas s’appelle le <strong>taux d’apprentissage</strong>. Trop petit, l’apprentissage n’en finit pas. Trop grand, on enjambe la vallée et l’erreur explose. Essayez ci-dessous.</p>`,
-      after: `<p>Un réseau de neurones comme celui de ChatGPT fonctionne exactement sur ce principe, mais avec des milliards de paramètres au lieu de deux, et une méthode de calcul automatique des directions appelée <strong>rétropropagation</strong>.</p>`
+      after: `<p>Un réseau de neurones comme celui de ChatGPT fonctionne exactement sur ce principe, mais avec des milliards de paramètres au lieu de deux et une méthode de calcul automatique des directions appelée <strong>rétropropagation</strong>.</p>`
     },
 
     chatgpt: {
@@ -394,7 +394,7 @@ window.I18N.fr = {
       lead: "ChatGPT ne cherche pas la réponse dans une base de données. Il devine, mot après mot, la suite la plus probable.",
       body: `
 <p>ChatGPT est un <strong>grand modèle de langage</strong> (LLM, pour <em>Large Language Model</em>). Il a d’abord été entraîné sur une immense quantité de textes avec une seule consigne : prédire le mot suivant. Plus précisément, il découpe le texte en petits morceaux appelés <strong>tokens</strong>, un mot ou un bout de mot.</p>
-<p>Pour bien prédire la suite d’une phrase, il faut avoir capté énormément de choses : la grammaire, le sens des mots, des faits sur le monde, et même des raisonnements simples. C’est ce qui donne l’impression que le modèle « comprend ».</p>
+<p>Pour bien prédire la suite d’une phrase, il faut avoir capté énormément de choses : la grammaire, le sens des mots, des faits sur le monde et même des raisonnements simples. C’est ce qui donne l’impression que le modèle « comprend ».</p>
 <p>Quand vous posez une question, le modèle calcule une probabilité pour chaque token possible, en choisit un, l’ajoute au texte, puis recommence jusqu’à la fin de la réponse. Son architecture, le <strong>Transformer</strong>, repose sur un mécanisme d’<strong>attention</strong> qui relie chaque mot à tous ceux qui le précèdent, même éloignés.</p>
 <p>Une seconde phase d’entraînement, guidée par des retours humains, lui apprend ensuite à répondre de façon utile plutôt qu’à simplement continuer le texte.</p>`,
       after: `<p>La <strong>température</strong> règle la part de hasard : basse, le modèle choisit presque toujours le mot le plus probable ; haute, il ose des mots moins attendus. C’est aussi pour cela qu’un modèle de langage peut affirmer avec aplomb quelque chose de faux : il produit ce qui est plausible, pas ce qui est vérifié.</p>`,
@@ -426,7 +426,7 @@ window.I18N.fr = {
       title: "Comment l’IA voit-elle une image ?",
       lead: "Pour un ordinateur, une image n’est qu’un tableau de nombres. Tout l’enjeu est d’y retrouver des formes.",
       body: `
-<p>Une photo est une grille de pixels, et chaque pixel est un nombre qui indique son intensité (trois nombres pour une image en couleur : rouge, vert, bleu). Une photo de smartphone, ce sont des millions de nombres.</p>
+<p>Une photo est une grille de pixels et chaque pixel est un nombre qui indique son intensité (trois nombres pour une image en couleur : rouge, vert, bleu). Une photo de smartphone, ce sont des millions de nombres.</p>
 <p>Les <strong>réseaux de neurones convolutifs</strong> (CNN) analysent cette grille avec de petits <strong>filtres</strong> : des carrés de 3 × 3 nombres qu’on fait glisser sur toute l’image. À chaque position, on multiplie les pixels par les nombres du filtre et on additionne le tout. Le résultat est fort là où l’image ressemble au motif du filtre.</p>
 <p>Les premières couches détectent des contours et des textures. Les suivantes combinent ces contours en formes (un œil, une roue), puis en objets entiers. La grande différence avec le traitement d’image classique : le réseau ne reçoit pas des filtres choisis à la main, il <strong>apprend</strong> lui-même ceux qui lui sont utiles pendant l’entraînement.</p>`,
       after: `<p>C’est sur ce principe que repose mon projet de génération de légendes : un CNN (ResNet) transforme l’image en une description numérique, puis un réseau de langage la traduit en une phrase comme « un chien court sur la plage ».</p>`
@@ -440,7 +440,7 @@ window.I18N.fr = {
 <p>Dans l’industrie, on fait traditionnellement la maintenance soit après la panne, ce qui coûte cher et peut être dangereux, soit à dates fixes, au risque de remplacer des pièces encore en bon état. La <strong>maintenance prédictive</strong> ouvre une troisième voie : surveiller l’état réel de l’équipement et intervenir au bon moment.</p>
 <p>Des capteurs mesurent en continu la pression, le débit, la température ou les vibrations. Un modèle apprend à quoi ressemble le <strong>fonctionnement normal</strong>, puis signale tout ce qui s’en écarte : c’est la <strong>détection d’anomalies</strong>.</p>
 <p>La méthode la plus simple calcule, à chaque instant, la moyenne et la dispersion (l’écart-type) des mesures récentes. Une valeur trop éloignée de la moyenne déclenche une alerte. Toute la difficulté est de régler le seuil : trop bas, on croule sous les fausses alertes ; trop haut, on rate les vraies pannes.</p>`,
-      after: `<p>Dans mon projet de fin d’études sur des vannes de contrôle, j’ai comparé cette logique à des modèles plus avancés : <strong>Isolation Forest</strong>, qui isole les mesures atypiques, <strong>XGBoost</strong>, qui apprend à partir des pannes passées, et un réseau <strong>LSTM</strong>, capable de suivre l’évolution d’un signal dans le temps.</p>`
+      after: `<p>Dans mon projet de fin d’études sur des vannes de contrôle, j’ai comparé cette logique à des modèles plus avancés : <strong>Isolation Forest</strong>, qui isole les mesures atypiques, <strong>XGBoost</strong>, qui apprend à partir des pannes passées et un réseau <strong>LSTM</strong>, capable de suivre l’évolution d’un signal dans le temps.</p>`
     },
 
     limites: {
@@ -451,8 +451,8 @@ window.I18N.fr = {
 <p><strong>Elle reproduit les biais de ses données.</strong> Un modèle apprend à partir d’exemples passés. Un outil de recrutement entraîné sur dix ans de CV majoritairement masculins risque d’apprendre qu’être un homme est un critère de réussite. C’est ce qui est arrivé à Amazon, qui a abandonné un tel outil en 2018.</p>
 <p><strong>Elle peut se tromper avec assurance.</strong> Les modèles de langage produisent parfois des informations fausses mais parfaitement formulées, qu’on appelle des <strong>hallucinations</strong>. Ils génèrent du texte plausible sans vérifier les faits.</p>
 <p><strong>Elle généralise mal hors de son terrain.</strong> Un modèle entraîné sur des photos prises de jour peut échouer la nuit. Un modèle de maintenance appris sur une machine neuve peut être dérouté par une machine usée.</p>
-<p><strong>Elle est difficile à expliquer.</strong> Un réseau de neurones à des millions de paramètres ne justifie pas ses décisions. C’est un vrai problème en médecine ou en finance, et tout un champ de recherche, l’<strong>IA explicable</strong>, s’y consacre.</p>
-<p><strong>Elle a un coût énergétique.</strong> Entraîner et faire tourner les grands modèles demande beaucoup de calcul, donc d’électricité, et d’eau pour refroidir les centres de données.</p>`,
+<p><strong>Elle est difficile à expliquer.</strong> Un réseau de neurones à des millions de paramètres ne justifie pas ses décisions. C’est un vrai problème en médecine ou en finance et tout un champ de recherche, l’<strong>IA explicable</strong>, s’y consacre.</p>
+<p><strong>Elle a un coût énergétique.</strong> Entraîner et faire tourner les grands modèles demande beaucoup de calcul, donc d’électricité et d’eau pour refroidir les centres de données.</p>`,
       after: `<p class="takeaway"><strong>À retenir :</strong> une IA est un outil statistique puissant. Bien l’utiliser, c’est vérifier ses données, mesurer ses erreurs et garder un humain dans la boucle pour les décisions importantes.</p>`
     }
   },
