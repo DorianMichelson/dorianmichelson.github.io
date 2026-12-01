@@ -7,6 +7,8 @@ window.I18N.fr = {
     iaTitle: "Comprendre l’IA | Dorian Gotty Michelson",
     sfTitle: "Ce que je sais faire | Dorian Gotty Michelson",
     sfDescription: "Dix démonstrations interactives de mes compétences en machine learning, données et ingénierie.",
+    makingTitle: "Comment j’ai fait ce site | Dorian Gotty Michelson",
+    makingDescription: "Travailler avec l'IA",
     iaDescription: "Six articles illustrés de démonstrations interactives pour comprendre l’intelligence artificielle, sans prérequis."
   },
 
@@ -140,8 +142,9 @@ window.I18N.fr = {
   },
 
   footer: {
-    made: "Site conçu et codé à la main en HTML, CSS et JavaScript.",
-    stats: "Mesure d’audience anonyme, sans cookie (Umami)."
+    made: "Site en HTML, CSS et JavaScript, sans framework, conçu avec l’aide de l’IA Claude (fouillez dans le site vous en saurez d'avantage sur l'utilisation de l'IA dans ce projet).",
+    stats: "Mesure d’audience anonyme, sans cookie (Umami).",
+    making: "Comment j’ai fait ce site"
   },
 
   sf: {
@@ -323,6 +326,22 @@ window.I18N.fr = {
       binary: "En binaire, la partie réseau est en couleur",
       invalid: "Adresse invalide : quatre nombres entre 0 et 255, séparés par des points."
     }
+  },
+
+  making: {
+    title: "Comment j’ai fait ce site",
+    lead: "Si vous avez déjà lu du code écrit par une IA, vous avez peut-être reconnu quelques réflexes dans le CSS de ce site. C’est normal, et je préfère vous le dire moi-même.",
+    whoTitle: "Qui a fait quoi",
+    who: `
+<p>J’ai construit ce site avec Claude, l’IA d’Anthropic. Le design web n’est pas mon métier : je viens de la data science et du développement logiciel, et mon parcours le montre assez clairement. J’ai donc confié à Claude la partie visuelle du site.</p>
+<p>L’idée du site vient de moi, comme son contenu et le choix des sujets. Les démos et les articles portent sur ce que je pratique vraiment : la maintenance prédictive de mon projet de fin d’études, les séries temporelles, SQL, le calcul haute performance que j’ai découvert chez Météo France.</p>
+<p>Je comprends ce code et je sais l’expliquer, du petit réseau de neurones de la page d’accueil jusqu’à la détection d’anomalies.</p>`,
+    whyTitle: "Pourquoi je travaille avec une IA",
+    why: `
+<p>Sans IA, ce site m’aurait sans doute demandé plusieurs semaines, et une bonne partie de ce temps serait passée à chercher pourquoi une grille débordait ou pourquoi un menu refusait de s’ouvrir sur mobile. Je n’y aurais rien appris d’utile pour mon métier.</p>
+<p>C’est ce que je retiens de ce projet. Se passer de l’IA aujourd’hui, c’est surtout perdre du temps sur des tâches qu’elle fait bien, au lieu de le consacrer à ce qui demande de réfléchir : comprendre le besoin et vérifier le résultat.</p>
+<p>Je ne lui fais pas confiance les yeux fermés pour autant. Une IA peut se tromper avec beaucoup d’assurance (c’est d’ailleurs un des sujets de la page <a href="ia.html#limites">Comprendre l’IA</a>), alors je relis et je teste avant de publier. C’est mon nom qui est sur ce site, c’est donc à moi d’en répondre.</p>`,
+    outro: `Une question sur ma façon de travailler, ou un réflexe CSS que vous avez repéré ? <a href="index.html#contact">Écrivez-moi</a>.`
   },
 
   ia: {

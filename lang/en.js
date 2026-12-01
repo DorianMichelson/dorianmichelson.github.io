@@ -7,6 +7,8 @@ window.I18N.en = {
     iaTitle: "Understanding AI | Dorian Gotty Michelson",
     sfTitle: "What I can do | Dorian Gotty Michelson",
     sfDescription: "Ten interactive demos of my skills in machine learning, data and engineering.",
+    makingTitle: "How I built this site | Dorian Gotty Michelson",
+    makingDescription: "How this site was built with Claude, an AI, and why I work with AI.",
     iaDescription: "Six articles with interactive demos to understand artificial intelligence, no background needed."
   },
 
@@ -140,8 +142,9 @@ window.I18N.en = {
   },
 
   footer: {
-    made: "Designed and hand-coded in HTML, CSS and JavaScript.",
-    stats: "Anonymous, cookie-free visitor statistics (Umami)."
+    made: "Built in HTML, CSS and JavaScript, no framework, with help from Claude, an AI.",
+    stats: "Anonymous, cookie-free visitor statistics (Umami).",
+    making: "How I built this site"
   },
 
   sf: {
@@ -324,6 +327,22 @@ window.I18N.en = {
       invalid: "Invalid address: four numbers between 0 and 255, separated by dots."
     }
   },
+
+    making: {
+        title: "How I built this site",
+        lead: "If you’ve ever read code written by an AI, you may have spotted a few familiar habits in this site’s CSS. That’s normal, and I’d rather tell you myself.",
+        whoTitle: "Who did what",
+        who: `
+<p>I built this site with Claude, Anthropic’s AI. Web design isn’t my job: my background is in data science and software development, and my résumé makes that pretty clear. So I handed the visual side of the site over to Claude.</p>
+<p>The idea for the site is mine, and so are its content and the choice of topics. The demos and articles cover things I actually work on: predictive maintenance from my final-year project, time series, SQL, and the high-performance computing I discovered at Météo France.</p>
+<p>I understand this code and can explain it, from the small neural network on the home page all the way to the anomaly detection.</p>`,
+        whyTitle: "Why I work with an AI",
+        why: `
+<p>Without AI, this site would probably have taken me several weeks, and a good chunk of that time would have gone into figuring out why a grid was overflowing or why a menu wouldn’t open on mobile. None of that would have taught me anything useful for my job.</p>
+<p>That’s my main takeaway from this project. Going without AI today mostly means wasting time on tasks it does well, instead of spending that time on the parts that take real thought: understanding the need and checking the result.</p>
+<p>That doesn’t mean I trust it blindly. An AI can be wrong with a lot of confidence (that’s actually one of the topics on the <a href="ia.html#limites">Understanding AI</a> page), so I review and test everything before publishing. My name is on this site, so I’m the one accountable for it.</p>`,
+        outro: `A question about how I work, or a CSS habit you’ve spotted? <a href="index.html#contact">Get in touch</a>.`
+    },
 
   ia: {
     title: "Understanding AI",

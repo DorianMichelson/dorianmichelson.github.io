@@ -34,7 +34,8 @@
     return new Promise((resolve, reject) => {
       if (window.I18N && window.I18N[code]) return resolve();
       const s = document.createElement("script");
-      s.src = "lang/" + code + ".js";
+      const v = document.documentElement.dataset.version;
+      s.src = "lang/" + code + ".js" + (v ? "?v=" + encodeURIComponent(v) : "");
       s.onload = () => resolve();
       s.onerror = () => reject(new Error("Langue introuvable : " + code));
       document.head.appendChild(s);
